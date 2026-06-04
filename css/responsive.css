@@ -1,0 +1,145 @@
+@media(max-width: 600px){
+
+    /* Header Section */
+    nav{
+        display: none;
+    }
+
+    .fa-bars{
+        display: block;
+        font-size: 24px;
+    }
+
+    body{
+        padding: 1rem 2rem;
+    }
+
+    
+    
+    /* End of Header Section */
+
+   .hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+   }
+
+   .left-hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+   }
+
+   .left-hero h1{
+    font-size: 28px;
+    text-align: center;
+   }
+
+   .left-hero p{
+    font-size: 16px;
+    width: 80%;
+    text-align: center;
+   }
+
+   .right-hero img{
+    margin-top: 2rem;
+    width: 300px;
+    height: 300px;
+   }
+
+   .left-hero button{
+    width: 70%;
+   }
+
+   /* End of Hero Section */
+
+   /* Our Services Section */
+
+   .service-top p{
+    width: 80%
+   }
+
+   .service-bottom{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   }
+
+   /* End of Services */
+
+   /* Leading Section */
+   .leading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+   }
+
+   .leading-image img{
+    margin-top: 10px;
+    width: 300px;
+    height: 300px;
+   }
+   .leading-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .leading-content h3{
+    width: 80%;
+   }
+
+   .leading-content p{
+    width: 80%;
+   }
+   /* End of leading section */
+
+   /* Download section */
+   
+   .download{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: auto;
+   }
+
+   .download-content h3{
+
+    width: 150%;
+   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+   /* End of download section */
+
+
+   /* Customer section */
+
+   .customer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .customer-top{
+    font-size: 24px;
+   }
+
+}
